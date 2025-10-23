@@ -1,7 +1,7 @@
-<p align="center">
+<div align="center">
   <h1>💬 ft_irc</h1>
-  <b><i>Minimal IRC server written in C++ — networking, sockets, and protocol parsing</i></b><br>
-</p>
+  <p><em>Minimal IRC server written in C++ — networking, sockets, and protocol parsing</em></p>
+</div>
 
 <h3 align="center">
   <a href="#about">About</a>
