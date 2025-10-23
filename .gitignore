@@ -1,0 +1,6 @@
+objs/
+ircserv
+py_test.py
+.vscode/
+googletests/googletest/
+googletests/build/
